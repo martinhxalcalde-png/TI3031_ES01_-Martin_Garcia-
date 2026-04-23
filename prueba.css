@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body *{
+    border: solid 1px black;
+}
+
+body{
+    display: grid;
+    height: 100vh;
+    /*Indicar columnas y filas*/
+    grid-template-columns:1fr 1fr ;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+}
+
+h2{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    background-color: #74C69D;
+}
+nav{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    background-color: #1B4332;
+}
+
+#sec1{
+    grid-column: 1/3;
+    background-color: #2C2C54;
+}
+
+#sec2{
+    grid-column: 1/4;
+    background-color: #2C2C54;
+}
+
+#sec3{
+    grid-column: 1/2;
+    background-color: pink;
+}
+
+#sec4{
+    grid-column: 1/2;
+    background-color: #FAFAFA;
+}
+#sec5{
+    grid-column-start: 1;
+    grid-column-end: 3;
+    background-color: #FAFAFA;
+
+}
+#sec6{
+    grid-column: 1/3;
+    background-color: #2D6A4F;
+}
+footer{
+    grid-column: 1/3;
+    background-color: blue;
+}
